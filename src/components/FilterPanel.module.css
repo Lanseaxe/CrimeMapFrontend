@@ -1,0 +1,91 @@
+.panel {
+  width: 360px;
+  min-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 22px;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+}
+
+.panel h1 {
+  margin: 0;
+  font-size: 1.4rem;
+  line-height: 1.3;
+}
+
+.panelSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.panelSectionRow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.panelSection label {
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.panelSection select,
+.panelSection input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-size: 0.97rem;
+}
+
+.panelSection select:focus,
+.panelSection input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+.buttonRow {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.primaryButton,
+.secondaryButton {
+  flex: 1;
+  border: none;
+  border-radius: 14px;
+  min-height: 46px;
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+.primaryButton {
+  background: #6366f1;
+  color: #ffffff;
+}
+
+.secondaryButton {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.panelSection select option {
+  color: #0f172a;
+}
+
+@media (max-width: 1180px) {
+  .panel {
+    width: 100%;
+    min-width: unset;
+  }
+}

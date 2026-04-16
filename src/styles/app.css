@@ -1,0 +1,133 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #eef2ff;
+}
+
+button {
+  cursor: pointer;
+}
+
+.layout {
+  display: flex;
+  gap: 18px;
+  padding: 18px;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.statsBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px 20px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  min-height: 64px;
+}
+
+.mapContainer {
+  flex: 1;
+  min-height: 580px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.12);
+}
+
+.preloadCard {
+  background: linear-gradient(135deg, #fff7ed 0%, #ffffff 55%, #ecfeff 100%);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.09);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.preloadCardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.preloadCardHeader p {
+  margin: 6px 0 0;
+  color: #475569;
+}
+
+.preloadButton {
+  border: none;
+  min-height: 46px;
+  padding: 0 18px;
+  border-radius: 14px;
+  background: #0f766e;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.preloadMeta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #334155;
+  font-size: 0.95rem;
+}
+
+.progressTrack {
+  width: 100%;
+  height: 14px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(148, 163, 184, 0.22);
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #f97316 0%, #14b8a6 100%);
+  transition: width 0.4s ease;
+}
+
+.progressFill.isFailed {
+  background: #dc2626;
+}
+
+.preloadHint {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 1180px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .preloadCardHeader {
+    flex-direction: column;
+  }
+
+  .mapContainer {
+    min-height: 520px;
+  }
+}
